@@ -16,17 +16,23 @@ class TranQuangHuy:
     def __init__(self):
         self.name = "Tran Quang Huy"
         self.location = "Hanoi, Vietnam"
-        self.status = "Student"
+        self.status = "Information Technology Student"
         self.interests = [
             "AI Engineering",
             "Machine Learning",
             "Software Development",
+            "Cloud Computing",
         ]
-        self.currently = "Learning to build practical AI-powered applications"
-        self.open_to = "Learning, collaboration, and new opportunities"
+        self.tech_stack = ["Python", "SQL", "Git"]
+        self.currently = [
+            "Learning to build AI applications and automate workflows",
+            "Exploring AWS and cloud deployment",
+        ]
+        self.open_to = "Collaboration and internship opportunities"
 
     def say_hi(self):
         return "Thanks for visiting my GitHub profile!"
+
 
 me = TranQuangHuy()
 print(me.say_hi())
@@ -36,8 +42,6 @@ print(me.say_hi())
 ### `github.stats`
 
 <p align="center">
-  <img src="https://github-readme-stats-three-rosy-97.vercel.app/api?username=qh120411&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160"/>
-  &nbsp;
   <img src="https://github-readme-stats-three-rosy-97.vercel.app/api/top-langs/?username=qh120411&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" height="160"/>
 </p>
 
