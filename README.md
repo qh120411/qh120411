@@ -17,8 +17,8 @@ class TranQuangHuy:
         self.name = "Tran Quang Huy"
         self.location = "Hanoi, Vietnam"
         self.status = "Information Technology Student"
+        self.main_focus = "AI Engineering"
         self.interests = [
-            "AI Engineering",
             "Machine Learning",
             "Software Development",
             "Cloud Computing",
@@ -28,7 +28,7 @@ class TranQuangHuy:
             "Learning to build AI applications and automate workflows",
             "Exploring AWS and cloud deployment",
         ]
-        self.open_to = "Collaboration and internship opportunities"
+        self.open_to = "AI projects, collaboration, and internships"
 
     def say_hi(self):
         return "Thanks for visiting my GitHub profile!"
